@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:\\\\Users\\\\zafer\\\\Herd\\\\wax_pro\\\\\" && ls \"C:\\\\Users\\\\zafer\\\\Herd\\\\wax_pro\\\\includes\" && ls \"C:\\\\Users\\\\zafer\\\\Herd\\\\wax_pro\\\\css\" && ls \"C:\\\\Users\\\\zafer\\\\Herd\\\\wax_pro\\\\js\")",
+      "Bash(ls /home)",
+      "Read(//var/**)",
+      "Bash(ls /tmp)",
+      "Bash(pwd && echo \"---\" && ls ~)",
+      "Bash(grep -E '\\\\.\\(json|toml|yaml|yml|lock|env\\)$|package|composer|requirements|Gemfile|Cargo')",
+      "Bash(sed -i 's/rgba\\(204,0,0,/rgba\\(160,40,53,/g' /c/Users/zafer/Herd/wax_pro/*.php /c/Users/zafer/Herd/wax_pro/includes/*.php && echo \"done\")"
+    ]
+  }
+}
