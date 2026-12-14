@@ -81,11 +81,6 @@
                         <i class="bi bi-envelope me-1"></i>تواصل معنا
                     </a>
                 </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="<?php echo isset($basePath) ? $basePath : ''; ?>student.php">
-                        <i class="bi bi-person-badge me-1"></i>المتدرب
-                    </a>
-                </li>
             </ul>
 
             <!-- CTA Button -->

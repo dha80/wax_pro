@@ -33,7 +33,6 @@
                     <li><a href="services.php">خدماتنا والباقات</a></li>
                     <li><a href="booking.php">احجز موعداً</a></li>
                     <li><a href="contact.php">تواصل معنا</a></li>
-                    <li><a href="student.php">بيانات المتدرب</a></li>
                 </ul>
             </div>
 
